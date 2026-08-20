@@ -4,6 +4,7 @@ import type { Value } from "platejs";
 
 import { Plate, usePlateEditor } from "platejs/react";
 
+import { loadCodeBlockGrammarsForValue } from "@/plugins/code-block/lowlight";
 import { INITIAL_DISCUSSION_IDS } from "@/plugins/discussion/kit";
 
 import { Editor, EditorContainer } from "./editable";
@@ -17,12 +18,22 @@ export function PlateEditor() {
   const editor = usePlateEditor({
     plugins: EditorKit,
     value: async () => {
+      let value: Value;
+
       try {
-        return (await loadEditorValue(INITIAL_DISCUSSION_IDS)) ?? initialValue;
+        value = (await loadEditorValue(INITIAL_DISCUSSION_IDS)) ?? initialValue;
       } catch (error) {
         console.error("Failed to load the saved editor document", error);
-        return initialValue;
+        value = initialValue;
       }
+
+      try {
+        await loadCodeBlockGrammarsForValue(value);
+      } catch (error) {
+        console.error("Failed to load code block syntax highlighting", error);
+      }
+
+      return value;
     },
   });
 
