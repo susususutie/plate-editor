@@ -21,6 +21,12 @@
 - Tailwind CSS 4
 - Vite+
 
+## 目录约定
+
+- `src/plugins/<plugin>`：单个 Plate 插件拥有的 kit、节点和工具栏入口。
+- `src/editor`：编辑器装配、插件集合与跨插件共享的 Plate 代码。
+- `src/components`：可脱离 Plate 独立使用的通用 UI 组件。
+
 ## 开发
 
 ```bash

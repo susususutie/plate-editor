@@ -1,5 +1,5 @@
 import { Toaster } from "sonner";
-import { PlateEditor } from "@/components/editor/plate-editor";
+import { PlateEditor } from "@/editor/plate-editor";
 
 export default function App() {
   return (

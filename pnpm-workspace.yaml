@@ -48,7 +48,6 @@ catalog:
   "@platejs/caption": ^53.0.0
   "@platejs/floating": ^53.0.0
   "@radix-ui/react-toolbar": ^1.1.19
-  "@platejs/code-drawing": ^53.0.0
   react-textarea-autosize: ^8.5.9
   "@platejs/dnd": ^53.1.0
   "@platejs/emoji": ^53.1.7

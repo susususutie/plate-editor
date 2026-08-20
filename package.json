@@ -26,7 +26,6 @@
     "@platejs/callout": "catalog:",
     "@platejs/caption": "catalog:",
     "@platejs/code-block": "catalog:",
-    "@platejs/code-drawing": "catalog:",
     "@platejs/combobox": "catalog:",
     "@platejs/comment": "catalog:",
     "@platejs/date": "catalog:",
