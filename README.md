@@ -4,6 +4,8 @@
 
 项目可单独开发、构建和部署，并非 Plate 官方维护项目。
 
+在线体验：[GitHub Pages](https://susususutie.github.io/plate-editor/)
+
 ## 主要能力
 
 - 提供标题、段落、列表、引用、代码块、表格、链接、媒体、公式等富文本编辑能力。
@@ -41,6 +43,10 @@ vp run build
 # 本地预览
 vp preview
 ```
+
+## 部署
+
+推送到 `main` 分支后，GitHub Actions 会自动构建并部署到 GitHub Pages。也可以在仓库的 Actions 页面手动运行 `Deploy to GitHub Pages` 工作流。
 
 ## 数据保存
 
